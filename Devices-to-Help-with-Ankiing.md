@@ -3,7 +3,7 @@ Exe and .ahk files for below are here: [https://github.com/kennyhleung/HelpWithA
 The .ahk script files are for reference and if you want to edit and recompile.  
   
 Download and run the exes if you just want the mappings below.  The mappings work only when Anki is the active window.  
-Place it into C:\Users\{you}\\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup if you want it running when your computer starts.  (Shortcut to get there:  Type _Run_ in start menu then type _shell:startup_.)  
+Place it into C:\Users\\{you}\\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup if you want it running when your computer starts.  (Shortcut to get there:  Type _Run_ in start menu then type _shell:startup_.)  
 
 ## Presenter
 _The one I had bought, but any should work with script modifications: [https://www.amazon.com/Presentation-Powerpoint-Rechargeable-Hyperlink-Presenter/dp/B07JW8QRNJ](https://www.amazon.com/Presentation-Powerpoint-Rechargeable-Hyperlink-Presenter/dp/B07JW8QRNJ)_  
