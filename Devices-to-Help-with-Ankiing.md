@@ -1,8 +1,16 @@
+For Windows only. Uses https://autohotkey.com.  
+Exe and .ahk files for below are here: [https://github.com/kennyhleung/HelpWithAnkiing](https://github.com/kennyhleung/HelpWithAnkiing).
+The .ahk script files are for reference and if you want to edit and recompile.
+Download and run the exes if you just want the mappings below.  The mappings work only when Anki is the active window.
+Place it into C:\Users\{you}\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup if you want it running when your computer starts.  (Shortcut to get there.  Type _Run_ in start menu then type _shell:startup_.)
+
 ## Presenter
 _The one I had bought, but any should work with script modifications: https://www.amazon.com/Presentation-Powerpoint-Rechargeable-Hyperlink-Presenter/dp/B07JW8QRNJ_
-**Mapping: **
-
-**Pro: **
+**Mapping:**
+![](https://github.com/kennyhleung/HelpWithAnkiing/blob/master/Presenter/presenter.png?raw=true)
+**EXE link:**
+[https://github.com/kennyhleung/HelpWithAnkiing/raw/master/Presenter/presenter.exe](https://github.com/kennyhleung/HelpWithAnkiing/raw/master/Presenter/presenter.exe)
+**Pro:**
 - if you already have a presenter
 **Con:**
 - think having a dedicated button for Again, Hard, Easy, Very Easy seems crucial to me.
@@ -17,6 +25,8 @@ X (Up) = 2 = Good
 A (Right) = 3 = Easy
 B (Down) = 4 = Very Easy
 Side buttons = Star/flag the card
+**EXE link:**
+[https://github.com/kennyhleung/HelpWithAnkiing/raw/master/Joycon/switch.exe](https://github.com/kennyhleung/HelpWithAnkiing/raw/master/Joycon/switch.exe)
 **Pro:**
 - buttons are very quiet.  Being right handed, the R side controller is very comfortable.
 **Neutral:**
@@ -34,6 +44,8 @@ Right joystick = 3 = easy
 Up joystick = 4 = very easy
 A = star the card
 B = flag the card
+**EXE link:**
+[https://github.com/kennyhleung/HelpWithAnkiing/raw/master/VR%20Controller/acgam.exe](https://github.com/kennyhleung/HelpWithAnkiing/raw/master/VR%20Controller/acgam.exe)
 **Pro:**
 - cheap
 - can use while running in gym
