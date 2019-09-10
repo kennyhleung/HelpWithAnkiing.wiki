@@ -16,7 +16,7 @@ _The one I had bought, but any should work with script modifications: [https://w
 **Con:**  
 - think having a dedicated button for Again, Hard, Easy, Very Easy seems crucial to me.  
 - because of limited buttons, no button for very easy.  
-
+- Overall I preferred the Joycon and VR controller options more.
 ## Switch Joycon  
 **Mapping:**  
 ZR (back button) = spacebar = show card / default  
