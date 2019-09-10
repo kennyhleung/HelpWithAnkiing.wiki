@@ -5,7 +5,7 @@ Download and run the exes if you just want the mappings below.  The mappings wor
 Place it into C:\Users\{you}\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup if you want it running when your computer starts.  (Shortcut to get there.  Type _Run_ in start menu then type _shell:startup_.)
 
 ## Presenter
-_The one I had bought, but any should work with script modifications: https://www.amazon.com/Presentation-Powerpoint-Rechargeable-Hyperlink-Presenter/dp/B07JW8QRNJ_
+_The one I had bought, but any should work with script modifications: https://www.amazon.com/Presentation-Powerpoint-Rechargeable-Hyperlink-Presenter/dp/B07JW8QRNJ
 **Mapping:**
 ![](https://github.com/kennyhleung/HelpWithAnkiing/blob/master/Presenter/presenter.png?raw=true)
 **EXE link:**
@@ -36,14 +36,14 @@ Side buttons = Star/flag the card
 ## VR controller
 any would likely work again with script modifications, one I got: https://www.geekbuying.com/item/ACGAM-R1-Bluetooth-VR-Remote-Game-Controller-381400.html (took a little under 2 weeks to get here with the free shipping option; cheapest place I found)
 **Mapping:**
-Back button = spacebar = show card / default
-Back small button = undo
-Left joystick = 1 = again
-Down joystick = 2 = good
-Right joystick = 3 = easy
-Up joystick = 4 = very easy
-A = star the card
-B = flag the card
+>Back button = spacebar = show card / default
+>Back small button = undo
+>Left joystick = 1 = again
+>Down joystick = 2 = good
+>Right joystick = 3 = easy
+>Up joystick = 4 = very easy
+>A = star the card
+>B = flag the card
 **EXE link:**
 [https://github.com/kennyhleung/HelpWithAnkiing/raw/master/VR%20Controller/acgam.exe](https://github.com/kennyhleung/HelpWithAnkiing/raw/master/VR%20Controller/acgam.exe)
 **Pro:**
