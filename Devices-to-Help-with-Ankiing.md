@@ -51,5 +51,5 @@ B = flag the card
 - cheap  
 - can use while running in gym  
 **Con:**  
-- turns on in pairing mode, but after some time, will pair back with your paired laptop. I just leave it on all the time.  
+- turns on in pairing mode, but after some time, will pair back with your paired laptop. I just leave it on all the time to mitigate the pairing issue.  
 - back buttons are loud  
