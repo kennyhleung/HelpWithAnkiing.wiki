@@ -40,7 +40,7 @@ any would likely work again with script modifications, one I got: https://www.ge
 Back button = spacebar = show card / default    
 Back small button = undo  
 Left joystick = 1 = again  
-Down joystick = 2 = good  
+Down joystick = 2 = good (!!! note this is flipped than Switch mapping. Pushing down on Joystick is easier than up.))  
 Right joystick = 3 = easy  
 Up joystick = 4 = very easy  
 A = star the card  
@@ -51,5 +51,5 @@ B = flag the card
 - cheap  
 - can use while running in gym  
 **Con:**  
-- turns on in pairing mode, but after some time, will pair back with your paired laptop.  
+- turns on in pairing mode, but after some time, will pair back with your paired laptop. I just leave it on all the time.  
 - back buttons are loud  
